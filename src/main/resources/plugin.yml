@@ -4,9 +4,10 @@ main: com.example.rubikskills.RubikSkillsPlugin
 api-version: '1.20'
 commands:
   rubikwand:
-    description: Beri item pemicu Rubik Skills
+    description: Memberikan Rubik Cube Core
     usage: /rubikwand
     permission: rubikskills.use
 permissions:
   rubikskills.use:
-    default: true
+    description: Izinkan menggunakan Rubik Cube Core
+    default: op
