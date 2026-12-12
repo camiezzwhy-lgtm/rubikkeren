@@ -286,7 +286,7 @@ public class RubikSkillsPlugin extends JavaPlugin implements Listener {
                 for (BlockDisplay part : parts) {
                     if (part.isValid()) {
                         Transformation t = part.getTransformation();
-                        part.setTransformation(new Transformation(t.getTranslation(), rot, t.getScale(), new AxisAngle4f()));
+                        part.setTransformation(new Transformation(t.getTranslation(), rot, t.getScale(), new Quaternionf()));
                     }
                 }
                 ticks++;
